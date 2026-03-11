@@ -1,0 +1,293 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.reviews-page {
+   max-width: 1400px;
+    margin: 0 auto;
+    padding: 7rem 3rem;
+}
+
+.ratings-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+h2, h3 {
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+p {
+    font-size: 1rem;
+    color: #666;
+    margin: 0;
+}
+
+/* Container Flex */
+.reviews-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.left-section, .right-section {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Attraction Card */
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-content:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.card-image-wrapper {
+    width: 60px;
+    height: 60px;
+    overflow: hidden;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-text {
+    text-align: left;
+}
+
+.card-text h3 {
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+.card-text p {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+/* Cards: Rating, Review, Photo */
+.rating-card, .review-text-card, .photo-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.rating-card:hover, .review-text-card:hover, .photo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* Rating Section */
+.rating-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #3b82f6;
+}
+
+.stars {
+    font-size: 2.2rem;
+    color: #ffd700;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.star {
+    margin: 0 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.star:hover {
+    transform: scale(1.2);
+}
+
+.rating-description {
+    color: #555;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.recommendation-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Submit Button */
+.submit-button {
+    background-color: #3b82f6;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    align-self: flex-start;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Review Textarea */
+.textarea-wrapper {
+    margin-top: 20px;
+}
+
+.textarea-wrapper p {
+    color: #777;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+textarea {
+    width: 100%;
+    height: 200px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    resize: vertical;
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.6;
+    background-color: #f7f9fa;
+    transition: border 0.3s;
+}
+
+textarea:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+/* Photo Card */
+.photo-card {
+    border: 1px dashed #cbd5e1;
+    padding: 20px;
+}
+
+.photo-card h3 {
+    margin-bottom: 15px;
+    color: #3b82f6;
+}
+
+.photo-upload-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.photo-thumbnail {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #fff;
+    padding: 5px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.photo-thumbnail:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.thumbnail-image-wrapper {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.thumbnail-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-thumbnail p {
+    font-size: 0.8em;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* Add Photo Button */
+.add-photo-button {
+    background-color: #f7f9fa;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    height: 160px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.add-photo-button:hover {
+    background-color: #e0f2fe;
+    transform: scale(1.05);
+}
+
+.add-photo-button svg {
+    width: 40px;
+    height: 40px;
+    color: #3b82f6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .reviews-container {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .photo-upload-grid {
+        grid-template-columns: 1fr;
+    }
+}

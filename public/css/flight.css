@@ -1,0 +1,210 @@
+/* Container */
+.flight-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6rem 2rem 2rem 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Flight Header */
+.flight-header {
+    margin-bottom: 2rem;
+}
+
+.flight-header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+}
+
+/* Search Input */
+.search-container {
+    position: relative;
+    max-width: 400px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    border: 2px solid #d1d5db;
+    outline: none;
+    font-size: 0.9375rem;
+    color: #4b5563;
+    transition: 0.3s;
+}
+
+.search-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    color: #6b7280;
+    pointer-events: none;
+}
+
+.search-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Search Card */
+.search-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+.trip-toggle {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 0.75rem 0;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    background: #f3f4f6;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.toggle-btn.active {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+/* Search Grid */
+.search-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+.input-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+}
+
+.input-box small {
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+.input-box input {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #d1d5db;
+    width: 100%;
+}
+
+.btn-search {
+    padding: 0.75rem 2rem;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-search:hover {
+    background-color: #2563eb;
+}
+
+/* Flight Cards */
+.flight-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.ticket-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+}
+
+.airline-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.airline-brand img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.route-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.airport-code {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.time-label {
+    color: #6b7280;
+    font-size: 0.8rem;
+}
+
+.select-btn {
+    padding: 0.5rem 1.5rem;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.select-btn:hover {
+    background: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-card,
+    .ticket-card {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .route-info {
+        flex-direction: column;
+    }
+
+    .search-grid {
+        flex-direction: column;
+    }
+}

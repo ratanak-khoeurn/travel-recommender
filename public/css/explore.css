@@ -1,0 +1,535 @@
+/* =========================
+GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #333;
+    background: #f9fafb;
+    line-height: 1.5;
+}
+
+/* =========================
+ICON BUTTON
+========================= */
+
+.icon-button {
+    width: 42px;
+    height: 42px;
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+.icon-button:hover {
+    background: rgba(0, 0, 0, 0.06);
+    transform: scale(1.05);
+}
+
+.icon-button svg {
+    width: 22px;
+    height: 22px;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+
+    width: 20px;
+    height: 20px;
+
+    background: #22d3ee;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* =========================
+HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8rem 2rem 3rem;
+
+    background-image: url("https://images.unsplash.com/photo-1598971639058-fab3c3109a00?w=1600");
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 1200px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 2rem;
+}
+
+/* =========================
+CATEGORY BUTTONS
+========================= */
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.category-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    padding: 0.8rem 1.6rem;
+
+    background: white;
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+    transition: all 0.25s ease;
+}
+
+.category-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.category-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* =========================
+SEARCH FORM
+========================= */
+
+.search-form {
+    width: 100%;
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 2rem;
+
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.form-field {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    padding: 1rem 1.5rem;
+
+    border-right: 1px solid #eee;
+
+    transition: 0.2s;
+}
+
+.form-field:hover {
+    background: #f8fafc;
+}
+
+.form-field:last-child {
+    border-right: none;
+}
+
+.form-field svg {
+    width: 24px;
+    height: 24px;
+    color: #6b7280;
+}
+
+.field-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.field-input {
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* =========================
+MAIN CONTENT
+========================= */
+
+.main-content {
+    max-width: 1400px;
+    margin: auto;
+    padding: 3rem 2rem;
+}
+
+/* =========================
+SECTION HEADER
+========================= */
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* VIEW MORE BUTTON */
+
+.view-more-btn {
+    padding: 0.6rem 1.6rem;
+
+    background: #111827;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    transition: 0.25s;
+}
+
+.view-more-btn:hover {
+    transform: translateX(6px);
+    background: #374151;
+}
+
+/* =========================
+TOUR CARDS
+========================= */
+
+.tour-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+    gap: 1.6rem;
+
+    margin-bottom: 4rem;
+}
+
+.tour-card {
+    background: white;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.tour-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card-image {
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+}
+
+.tour-card-content {
+    padding: 1.2rem;
+}
+
+.tour-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.tour-card-subtitle {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.tour-card-arrow {
+    float: right;
+}
+
+/* =========================
+HOTEL SECTION
+========================= */
+
+.hotel-section {
+    margin-bottom: 4rem;
+}
+
+.hotel-content-wrapper {
+    display: grid;
+
+    grid-template-columns: 1fr 300px;
+
+    gap: 2rem;
+}
+
+.hotel-table {
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 2rem;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hotel-row {
+    display: grid;
+
+    grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+
+    align-items: center;
+
+    padding: 1.4rem 0;
+
+    border-bottom: 1px solid #eee;
+
+    gap: 1rem;
+}
+
+.hotel-row:hover {
+    background: #f9fafb;
+}
+
+.hotel-row:last-child {
+    border: none;
+}
+
+.hotel-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.hotel-info p {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.hotel-price .original {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.hotel-price .current {
+    font-weight: 700;
+}
+
+.hotel-discount .price {
+    font-weight: 700;
+}
+
+/* BOOK BUTTON */
+
+.book-now-btn {
+    padding: 0.55rem 1.3rem;
+
+    border-radius: 8px;
+
+    border: 2px solid #e5e7eb;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.book-now-btn:hover {
+    background: #111827;
+    color: white;
+
+    border-color: #111827;
+}
+
+/* =========================
+SIDEBAR
+========================= */
+
+.sidebar {
+    background: white;
+
+    padding: 1.5rem;
+
+    border-radius: 16px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.filter-group {
+    margin-bottom: 2rem;
+}
+
+.filter-title {
+    font-weight: 600;
+    margin-bottom: 0.9rem;
+}
+
+.filter-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-chip {
+    padding: 0.5rem 1rem;
+
+    border-radius: 8px;
+
+    background: #f3f4f6;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 0.85rem;
+
+    transition: 0.2s;
+}
+
+.filter-chip:hover,
+.filter-chip.active {
+    background: #3b82f6;
+    color: white;
+}
+
+.filter-checkbox {
+    display: flex;
+    align-items: center;
+
+    gap: 0.7rem;
+
+    margin: 0.5rem 0;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+    .hotel-content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .hotel-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-field {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 6rem 1rem 2rem;
+    }
+
+    .main-content {
+        padding: 2rem 1rem;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
